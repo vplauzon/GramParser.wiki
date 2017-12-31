@@ -1,1 +1,1 @@
-Please refer to the *Code Tab* for documentation.
+Please refer to the [Code Tab](https://github.com/vplauzon/ParserAsServiceApi/blob/master/README.md) for documentation.
